@@ -18,6 +18,7 @@
 
 ## **Problem Definition**
 A toy company wants a launching device for launching different kinds of toys and it should be hard, movable and the launching capacity must be near around 2-3 meters and it should be automated.
+
 And the dimension of the device is near to 14*14 inches and it should be light weighted and this entire launching device must be done within 3000 rupees and the quantity of around 10,000 devices.
 
 
