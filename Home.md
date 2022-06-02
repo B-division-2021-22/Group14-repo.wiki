@@ -50,7 +50,18 @@ Design a automatic ball launching device,which should be portable,durable and us
 |04|Indicate the completion of launching|
 ####  Problem definition version 1.3:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
- 
+# 2.Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+|SI.No|Functions|
+|----|---------|
+|01|Hold the ball|
+|02|Sense the ball|
+|03|Indecate the process of starting|
+|04|Launch the ball|
+|05|Indecate the process of completion|
+## 2.2 Function tree
+  
+![function tree - Microsoft Word (Product Activation Failed) 6_2_2022 4_13_50 PM](https://user-images.githubusercontent.com/105427388/171613201-883b0b0b-e30d-4eca-b45e-5d5cfbcdc873.png)
 
 
 
