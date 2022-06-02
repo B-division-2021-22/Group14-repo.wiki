@@ -17,14 +17,14 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |11|what should be its weight?| It should be light weighted.|-|-| yes|
 |12|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
 ### 1.2 Basic survey and requirements
-|SI.NO|Observations from surveys|Requirements|
+|S.NO|Observations from surveys|Requirements|
 |----|-----------------------|------------|
 |1|Weight of device|It should be easy to carry and transportable|
 |2|Cost|The device should be built with minimum budget|
 |3|Materials to be used|Light weighted and good mechanical strength|
 |4|No of balls to be launched|The device should launch 2-3 balls per minute|
 ### 1.3 Identifying Clients Objectives
-|SI.No|Objectives|
+|S.No|Objectives|
 |----|----------|
 |1|Device should me automatic|
 |2|Device should be user friendly|
@@ -52,7 +52,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
-|SI.No|Functions|
+|S.No|Functions|
 |----|---------|
 |01|Hold the ball|
 |02|Sense the ball|
@@ -62,6 +62,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## 2.2 Function tree
   
 <img src="https://user-images.githubusercontent.com/105427388/171613201-883b0b0b-e30d-4eca-b45e-5d5cfbcdc873.png" height=600 width=600>
+
 
 ## 2.3 Functional Clustering
 <img src="https://user-images.githubusercontent.com/105427388/171614386-46df3c0d-6e62-4fca-8009-045e7579d07e.png" height=600 width=600>
@@ -74,6 +75,32 @@ Design a automatic ball launching device,which should be portable,durable and us
 3.Indecator unit
 
 ## 2.5 Establishing Means-Morphological Chart
+|s.no|Functions|Means1|means2|means3|means4|
+|----|---------|------|------|------|------|
+|01|Holding object|Cylindrical|Circular|Rectangular|
+|02|Sensor|IR sensor|Weight sensor|Photo sensor|
+|03|Indication|Light indication|Buzzer|
+|04|Launching type|Straigth|parabolic|
+|05|Mechanism|Belt|Gear|
+
+## 2.6 Concept Generation
+#### 2.6.1 Concept 1
+<img src ="https://user-images.githubusercontent.com/105427401/171663031-4f1af692-4887-4f23-9796-b2caa91f433b.png" height=400 width=600>
+
+
+#### 2.6.1 Concept 2
+<img src="https://user-images.githubusercontent.com/105427401/171663549-66ed31dc-ab06-4ec7-bb4a-cfb36d8b9d0a.png" height=400 width=600>
+
+
+
+#### 2.6.1 Concept 3
+<img src="https://user-images.githubusercontent.com/105427401/171664616-15fe475a-1f29-4b72-8a38-396347926876.jpeg" height=400 width=600>
+
+
+
+
+#### 2.6.1 Concept 4
+ 
 
 
 
