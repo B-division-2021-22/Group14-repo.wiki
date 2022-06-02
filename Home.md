@@ -1,25 +1,61 @@
-# ED-1
-## **TEAM NUMBER-14**
+# 1.Problem Defination
+## Need Statement:
+PN toy company wants to develop new type of toys with launching and throwing mechanisms durable and safe to handle.
+### 1.1 Question and Answer
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Which type of launching device do you want?| For toys.| yes|-|-|
 |2|It should be made of which type of material?| Obviously it should be made of fiber like material.| yes|-|-|
-|3|For which kind of toys do you need a launching device?| We have different type of toys for which we need a launching device.| yes|-|-|
+|3|Device should indicate the process of start and end or not?|yes |-|yes|-|
 |4|How much distance should it cover  after launching?| Near around 2 to 3 meters.| | |yes|
-|5|Can you give few example of toys for which u want a launching device?| Just like soft toys, cars, rockets etc.. .|-| yes|-|
-|6| The launcher should be fixed or movable?| It should be both.|-| yes|-|
-|7| It should be automated or manual?| It should be automated.|-| yes|-|
+|5|Can you give example for which kind 0f ball do you want to launch?| light weighted balls|-|-|yes|
+|6| The launcher should be fixed or movable?| It should be movable.|yes|-|-|
+|7| It should be automated or manual?| It should be automated.|yes|-|-|
 |8| What is your budget?| It should not exceed 3000.|-|-| yes|
 |9|How many such type of launcher do you want?| Nearly around 10,000.|-|-| yes|
 |10|What should be its dimension?| It should be 14*14 inches|-|-| yes|
 |11|what should be its weight?| It should be light weighted.|-|-| yes|
-|12|Which type of design do you want on the device?| It should attract to the children.|-| yes|-|
+|12|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
+### 1.2 Basic survey and requirements
+|SI.NO|Observations from surveys|Requirements|
+|----|-----------------------|------------|
+|1|Weight of device|It should be easy to carry and transportable|
+|2|Cost|The device should be built with minimum budget|
+|3|Materials to be used|Light weighted and good mechanical strength|
+|4|No of balls to be launched|The device should launch 2-3 balls per minute|
+### 1.3 Identifying Clients Objectives
+|SI.No|Objectives|
+|----|----------|
+|1|Device should me automatic|
+|2|Device should be user friendly|
+|3|Device should be portable|
+|4|Device material should be good and durable|
+#### Problem definition version 1.1:-
+Design a automatic ball launching device,which should be portable,durable and user friendly.
+### 1.4 Identify constraints
+|s.no|constraints|
+|----|-----------|
+|01|Device should be light weighted|
+|02|Dimensions should be 14 inches|
+|03|It should not exceed 3000 rupees|
+|04|It should launch light weighted balls|
+#### Problem definition version 1.2:-
+Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.
+### 1.5 Establish Functions
+|s.no|Functions|
+|----|---------|
+|01|Hold the ball|
+|02|Indicate the process of start|
+|03|Launch the ball|
+|04|Indicate the completion of launching|
+####  Problem definition version 1.3:-
+Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
+ 
 
 
-## **Problem Definition**
-A toy company wants a launching device for launching different kinds of toys and it should be hard, movable and the launching capacity must be near around 2-3 meters and it should be automated.
 
-And the dimension of the device is near to 14*14 inches and it should be light weighted and this entire launching device must be done within 3000 rupees and the quantity of around 10,000 devices.
+
+
 
 
 
