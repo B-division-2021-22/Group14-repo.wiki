@@ -103,6 +103,16 @@ Design a automatic ball launching device,which should be portable,durable and us
 <img src="https://user-images.githubusercontent.com/105427401/171681240-9c54bc32-8630-4229-8b51-84a01d5b5c21.png" height=400 width=600>
 
 ## Puechart
+|s.no|Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
+|----|----------------|-------|-------|-------|-------|-------|
+|1|Safety|6|++|+|datum|-|
+|2|Ease of use|8|++|+|datum|+|
+|3|Portability|7|+|++|datum|-|
+|4|Use of standard parts|7|++|+|datum|++|
+|5|Cost|3|-|--|datum|+|
+| |score(+)| |49|35|0|25|
+| |score(-)| |1|3|6|0|13|
+| |total| |48|29|0|12|
 
  
 
