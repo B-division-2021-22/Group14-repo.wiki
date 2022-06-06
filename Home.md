@@ -29,7 +29,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |1|Device should me automatic|
 |2|Device should be user friendly|
 |3|Device should be portable|
-|4|Device material should be good and durable|
+|4|Device material should be sustainable and durable|
 #### Problem definition version 1.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.
 ### 1.4 Identify constraints
