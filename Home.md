@@ -5,8 +5,8 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Which type of launching device do you want?| For toys.| yes|-|-|
-|2|It should be made of which type of material?| Obviously it should be made of fiber like material.| yes|-|-|
-|3|Device should indicate the process of start and end or not?|yes |-|yes|-|
+|2|It should be made of which type of material?|it should be made of fiber like material.| yes|-|-|
+|3|Device should indicate the process of start and end?|yes it should indicate |-|yes|-|
 |4|How much distance should it cover  after launching?| Near around 2 to 3 meters.| | |yes|
 |5|Can you give example for which kind 0f ball do you want to launch?| light weighted balls|-|-|yes|
 |6| The launcher should be fixed or movable?| It should be movable.|yes|-|-|
@@ -56,7 +56,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |----|---------|
 |01|Hold the ball|
 |02|Sense the ball|
-|03|Indecate the process of starting|
+|03|Indicate the process of starting|
 |04|Launch the ball|
 |05|Indecate the process of completion|
 ## 2.2 Function tree
