@@ -75,8 +75,8 @@ Design a automatic ball launching device,which should be portable,durable and us
 3.Indecator unit
 
 ## 2.5 Establishing Means-Morphological Chart
-|s.no|Functions|Means1|means2|means3|means4|
-|----|---------|------|------|------|------|
+|s.no|Functions|Means1|means2|means3|
+|----|---------|------|------|------|
 |01|Holding object|Cylindrical|Circular|Rectangular|
 |02|Sensor|IR sensor|Weight sensor|Photo sensor|
 |03|Indication|Light indication|Buzzer|
