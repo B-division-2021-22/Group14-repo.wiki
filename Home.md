@@ -112,7 +112,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |5|Cost|3|-|--|datum|+|
 | |score(+)| |49|35|0|25|
 | |score(-)| |3|6|0|13|
-| |total| |48|29|0|12|
+| |total| |46|29|0|12|
 
  
 
