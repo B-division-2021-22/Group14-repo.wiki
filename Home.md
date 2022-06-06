@@ -8,7 +8,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |2|It should be made of which type of material?|it should be made of fiber like material.| yes|-|-|
 |3|Device should indicate the process of start and end?|yes it should indicate |-|yes|-|
 |4|How much distance should it cover  after launching?| Near around 2 to 3 meters.| | |yes|
-|5|Can you give example for which kind 0f ball do you want to launch?| light weighted balls|-|-|yes|
+|5|Can you give example for which kind of ball do you want to launch?| light weighted balls|-|-|yes|
 |6| The launcher should be fixed or movable?| It should be movable.|yes|-|-|
 |7| It should be automated or manual?| It should be automated.|yes|-|-|
 |8| What is your budget?| It should not exceed 3000.|-|-| yes|
