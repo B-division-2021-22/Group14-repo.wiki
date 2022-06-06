@@ -103,7 +103,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 <img src="https://user-images.githubusercontent.com/105427401/171681240-9c54bc32-8630-4229-8b51-84a01d5b5c21.png" height=400 width=600>
 
 ## Pughchart
-|s.no|Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
+|s.no| Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
 |----|----------------|-------|-------|-------|-------|-------|
 |1|Safety|6|++|+|datum|-|
 |2|Ease of use|8|++|+|datum|+|
@@ -113,6 +113,15 @@ Design a automatic ball launching device,which should be portable,durable and us
 | |score(+)| |49|35|0|25|
 | |score(-)| |3|6|0|13|
 | |total| |46|29|0|12|
+
+
+
+##  Selected design:--
+<img src ="https://user-images.githubusercontent.com/105427401/171663031-4f1af692-4887-4f23-9796-b2caa91f433b.png" height=600 width=700>
+
+
+
+
 
  
 
