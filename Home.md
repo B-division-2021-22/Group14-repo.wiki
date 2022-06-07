@@ -2,6 +2,7 @@
 ## Need Statement:
 PN toy company wants to develop new type of toys with launching and throwing mechanisms durable and safe to handle.
 ### 1.1 Question and Answer
+                  Table 1:Question and Answer
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Which type of launching device do you want?|Toy launching| yes|-|-|
@@ -17,6 +18,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |11|what should be its weight?| It should be light weighted.|-|-| yes|
 |12|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
 ### 1.2 Basic survey and requirements
+           Table 2:obervation from a literature survey
 |S.NO|Observations from surveys|Requirements|
 |----|-----------------------|------------|
 |1|Weight of device|It should be easy to carry and transportable|
@@ -24,6 +26,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |3|Materials to be used|Light weighted and good mechanical strength|
 |4|No of balls to be launched|The device should launch 2-3 balls per minute|
 ### 1.3 Identifying Clients Objectives
+           Table 3: Objectives identified
 |S.No|Objectives|
 |----|----------|
 |1|Device should me automatic|
@@ -33,6 +36,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 #### Problem definition version 1.3.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.
 ### 1.4 Identify constraints
+            Table 4:Identified constraints
 |s.no|constraints|
 |----|-----------|
 |01|Device should be light weighted|
