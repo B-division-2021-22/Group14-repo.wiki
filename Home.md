@@ -40,7 +40,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |s.no|constraints|
 |----|-----------|
 |01|Device should be light weighted|
-|02|Dimensions should be 14 inches|
+|02|Dimensions should be 14*10*10 inches|
 |03|It should not exceed rupees 3000 |
 |04|It should launch light weighted balls|
 #### Problem definition version 1.4.1:-
