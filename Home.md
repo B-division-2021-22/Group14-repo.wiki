@@ -1,6 +1,6 @@
 # 1.Problem Defination
 ## Need Statement:
-PN toy company wants to develop new type of toys with launching and throwing mechanisms durable and safe to handle.
+PN toy company wants to develop new type of toys with launching and throwing mechanisms.Durable and safe to handle.
 ### 1.1 Question and Answer
                   Table 1:Question and Answer
 |S.NO| Questions| Answers| Objective| Function| Constraint|
