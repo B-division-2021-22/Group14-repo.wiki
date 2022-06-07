@@ -29,7 +29,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
            Table 3: Objectives identified
 |S.No|Objectives|
 |----|----------|
-|1|Device should me automatic|
+|1|Device should be automatic|
 |2|Device should be user friendly|
 |3|Device should be portable|
 |4|Device material should be sustainable and durable|
