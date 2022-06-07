@@ -14,7 +14,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |7| It should be automated or manual?| It should be automated.|yes|-|-|
 |8| What is your budget?| It should not exceed 3000.|-|-| yes|
 |9|How many such type of launcher do you want?| Nearly around 10,000.|-|-| yes|
-|10|What should be its dimension?| It should be 14*10*10 inches|-|-| yes|
+|10|What should be its dimension?| It should be 14* 10* 10 inches|-|-| yes|
 |11|what should be its weight?| It should be light weighted.|-|-| yes|
 |12|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
 ### 1.2 Basic survey and requirements
@@ -44,7 +44,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |03|It should not exceed rupees 3000 |
 |04|It should launch light weighted balls|
 #### Problem definition version 1.4.1:-
-Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14*10*10 inches and it should launch light weighted balls.
+Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.
 ### 1.5 Establish Functions
 |s.no|Functions|
 |----|---------|
@@ -52,7 +52,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Indicate the process of start and end|
 |03|Launch the ball|
 ####  Problem definition version 1.5.1:-
-Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14*10*10 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
+Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 |S.No|Functions|
