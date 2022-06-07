@@ -30,7 +30,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |2|Device should be user friendly|
 |3|Device should be portable|
 |4|Device material should be sustainable and durable|
-#### Problem definition version 1.1:-
+#### Problem definition version 1.3.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.
 ### 1.4 Identify constraints
 |s.no|constraints|
@@ -39,7 +39,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Dimensions should be 14 inches|
 |03|It should not exceed 3000 rupees|
 |04|It should launch light weighted balls|
-#### Problem definition version 1.2:-
+#### Problem definition version 1.4.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.
 ### 1.5 Establish Functions
 |s.no|Functions|
@@ -48,7 +48,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Indicate the process of start|
 |03|Launch the ball|
 |04|Indicate the completion of launching|
-####  Problem definition version 1.3:-
+####  Problem definition version 1.5.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
