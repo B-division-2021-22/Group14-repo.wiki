@@ -1,5 +1,5 @@
-# 1.Problem Defination
-## Need Statement:
+# 1.Problem Definition
+## Need Statement:1
 PN toy company wants to develop new type of toys with launching and throwing mechanisms.Durable and safe to handle.
 ### 1.1 Question and Answer
                   Table 1:Question and Answer
@@ -33,7 +33,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |2|Device should be user friendly|
 |3|Device should be portable|
 |4|Device material should be sustainable and durable|
-#### Problem definition version 1.3.1:-
+#### Problem definition version 1.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.
 ### 1.4 Identify constraints
             Table 4:Identified constraints
@@ -43,7 +43,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Dimensions should be 14* 10* 10 inches|
 |03|It should not exceed rupees 3000 |
 |04|It should launch light weighted balls|
-#### Problem definition version 1.4.1:-
+#### Problem definition version 1.2:-
 Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.
 ### 1.5 Establish Functions
 |s.no|Functions|
@@ -51,7 +51,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |01|Hold the ball|
 |02|Indicate the process of start and end|
 |03|Launch the ball|
-####  Problem definition version 1.5.1:-
+####  Problem definition version 1.3:-
 Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
