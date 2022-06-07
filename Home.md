@@ -80,7 +80,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
-|01|Holding object|Cylindrical|Circular|Rectangular|
+|01|Holding object|Cylindrical|Hemi sphere|Rectangular|
 |02|Sensor|IR sensor|Weight sensor|
 |03|Indication|Light indication|Buzzer|
 |04|Launching type|Straigth|parabolic|vertical|
