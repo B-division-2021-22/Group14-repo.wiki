@@ -88,7 +88,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 ## 2.6 Concept Generation
 #### 2.6.1 Concept 1
-<img src ="https://user-images.githubusercontent.com/105427388/172291731-7deac147-e1ab-4603-84c8-0d967411bce7.png" height=400 width=600>
+<img src ="https://user-images.githubusercontent.com/105427388/172293484-308342c3-f1ce-41bb-a264-09ae8e832474.png" height=400 width=600>
 
 
 #### 2.6.1 Concept 2
@@ -120,7 +120,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 
 ##  Selected design:--
-<img src ="https://user-images.githubusercontent.com/105427388/172291813-dffae799-047d-4bd0-a523-ed4fc634b4d2.png" height=600 width=700>
+<img src ="https://user-images.githubusercontent.com/105427388/172293558-a7502519-b29b-45d4-acde-3d9d2a238c76.png" height=600 width=700>
 
 
 
