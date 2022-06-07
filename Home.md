@@ -80,7 +80,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |01|Holding object|Cylindrical|Circular|Rectangular|
 |02|Sensor|IR sensor|Weight sensor|Photo sensor|
 |03|Indication|Light indication|Buzzer|
-|04|Launching type|Straigth|parabolic|
+|04|Launching type|Straigth|parabolic|vertical|
 |05|Mechanism|Belt|Gear|
 
 ## 2.6 Concept Generation
