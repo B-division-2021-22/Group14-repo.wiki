@@ -6,7 +6,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |S.NO| Questions| Answers| Objective| Function| Constraint|
 |----|---------|--------|----------|---------|-----------|
 |1|Which type of launching device do you want?|Toy launching| yes|-|-|
-|2|It should be made up of which type of material?|it should be made up of fiber like material.| yes|-|-|
+|2|It should be made up of which type of material?|it should be made up of fiber like material.| -|-|yes|
 |3|Device should indicate the process of start and end?|yes it should indicate |-|yes|-|
 |4|How much distance should it cover  after launching?| Near around 1 to 2 meters.| | |yes|
 |5|Can you give example for which kind of ball do you want to launch?| light weighted balls|-|-|yes|
