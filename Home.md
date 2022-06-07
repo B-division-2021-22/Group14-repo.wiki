@@ -108,10 +108,10 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## Pughchart
 |s.no| Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
 |----|----------------|-------|-------|-------|-------|-------|
-|1|Safety|9|++|+|datum|-|
-|2|Ease of use|7|++|+|datum|+|
+|1|Safety|6|++|+|datum|-|
+|2|Ease of use|8|++|+|datum|+|
 |3|Portability|7|+|++|datum|-|
-|4|Use of standard parts|6|++|+|datum|++|
+|4|Use of standard parts|7|++|+|datum|++|
 |5|Cost|3|-|--|datum|+|
 | |score(+)| |49|35|0|25|
 | |score(-)| |3|6|0|13|
