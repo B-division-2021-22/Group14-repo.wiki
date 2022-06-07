@@ -37,7 +37,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |----|-----------|
 |01|Device should be light weighted|
 |02|Dimensions should be 14 inches|
-|03|It should not exceed 3000 rupees|
+|03|It should not exceed rupees 3000 |
 |04|It should launch light weighted balls|
 #### Problem definition version 1.4.1:-
 Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14 inches and it should launch light weighted balls.
