@@ -58,7 +58,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Sense the ball|
 |03|Indicate the process of starting|
 |04|Launch the ball|
-|05|Indecate the process of completion|
+|05|Indicate the process of completion|
 ## 2.2 Function tree
   
 <img src="https://user-images.githubusercontent.com/105427388/171613201-883b0b0b-e30d-4eca-b45e-5d5cfbcdc873.png" height=600 width=600>
