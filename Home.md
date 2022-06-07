@@ -80,7 +80,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
-|01|Holding object|Cylindrical|Hemi sphere|Rectangular|
+|01|Holding object|Cylindrical|Circular|Rectangular|
 |02|Sensor|IR sensor|Weight sensor|
 |03|Indication|Light indication|Buzzer|
 |04|Launching type|Straigth|parabolic|vertical|
@@ -88,7 +88,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 ## 2.6 Concept Generation
 #### 2.6.1 Concept 1
-<img src ="https://user-images.githubusercontent.com/105427401/171663031-4f1af692-4887-4f23-9796-b2caa91f433b.png" height=400 width=600>
+<img src ="https://user-images.githubusercontent.com/105427388/172291731-7deac147-e1ab-4603-84c8-0d967411bce7.png" height=400 width=600>
 
 
 #### 2.6.1 Concept 2
@@ -108,10 +108,10 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## Pughchart
 |s.no| Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
 |----|----------------|-------|-------|-------|-------|-------|
-|1|Safety|6|++|+|datum|-|
-|2|Ease of use|8|++|+|datum|+|
+|1|Safety|9|++|+|datum|-|
+|2|Ease of use|7|++|+|datum|+|
 |3|Portability|7|+|++|datum|-|
-|4|Use of standard parts|7|++|+|datum|++|
+|4|Use of standard parts|6|++|+|datum|++|
 |5|Cost|3|-|--|datum|+|
 | |score(+)| |49|35|0|25|
 | |score(-)| |3|6|0|13|
@@ -120,7 +120,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 
 ##  Selected design:--
-<img src ="https://user-images.githubusercontent.com/105427401/171663031-4f1af692-4887-4f23-9796-b2caa91f433b.png" height=600 width=700>
+<img src ="https://user-images.githubusercontent.com/105427388/172291813-dffae799-047d-4bd0-a523-ed4fc634b4d2.png" height=600 width=700>
 
 
 
