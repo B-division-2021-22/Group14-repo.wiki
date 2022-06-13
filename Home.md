@@ -9,14 +9,13 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |2|It should be made up of which type of material?|it should be made up of fiber like material.| -|-|yes|
 |3|Device should indicate the process of start and end?|yes it should indicate |-|yes|-|
 |4|How much distance should it cover  after launching?| Near around 1 to 2 meters.| | |yes|
-|5|Can you give example for which kind of ball do you want to launch?| light weighted balls|-|-|yes|
-|6| The launcher should be fixed or movable?| It should be movable.|yes|-|-|
-|7| It should be automated or manual?| It should be automated.|yes|-|-|
-|8| What is your budget?| It should not exceed 3000.|-|-| yes|
-|9|How many such type of launcher do you want?| Nearly around 10,000.|-|-| yes|
-|10|What should be its dimension?| It should be 14* 10* 10 inches|-|-| yes|
-|11|what should be its weight?| It should be light weighted.|-|-| yes|
-|12|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
+|5| The launcher should be fixed or movable?| It should be movable.|yes|-|-|
+|6| It should be automated or manual?| It should be automated.|yes|-|-|
+|7| What is your budget?| It should not exceed 3000.|-|-| yes|
+|8|How many such type of launcher do you want?| Nearly around 10,000.|-|-| yes|
+|9|What should be its dimension?| It should be 14* 10* 10 inches|-|-| yes|
+|10|what should be its weight?| near around 100g ball.|-|-| yes|
+|11|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
 ### 1.2 Basic survey and requirements
            Table 2:obervation from a literature survey
 |S.NO|Observations from surveys|Requirements|
@@ -42,9 +41,9 @@ Design a automatic ball launching device,which should be portable,durable and us
 |01|Device should be light weighted|
 |02|Dimensions should be 14* 10* 10 inches|
 |03|It should not exceed rupees 3000 |
-|04|It should launch light weighted balls|
+|04|It should launch 100g balls|
 #### Problem definition version 1.2:-
-Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.
+Design a automatic ball launching device,which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch 100g balls.
 ### 1.5 Establish Functions
 |s.no|Functions|
 |----|---------|
@@ -52,7 +51,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 |02|Indicate the process of start and end|
 |03|Launch the ball|
 ####  Problem definition version 1.3:-
-Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch light weighted balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
+Design a automatic ball launching device,which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch 100g balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 |S.No|Functions|
@@ -80,7 +79,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
-|01|Holding object|Cylindrical|Circular|Rectangular|
+|01|Holding object|Cylindrical|Hemicircular|
 |02|Sensing the object|IR sensor|Weight sensor|
 |03|Indication|Light indication|Buzzer|
 |04|Launching type|Straigth|parabolic|vertical|
