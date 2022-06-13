@@ -102,8 +102,9 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 
 
-#### 2.6.4 Concept 4
-<img src="https://user-images.githubusercontent.com/105427388/172292235-3e51c1e9-ea31-4410-887b-6b98f8c5d4b4.png" height=400 width=600>
+#### 2.6.4 Concept
+<img src="https://user-images.githubusercontent.com/105427781/173401423-9c96d617-f3f0-4d2e-94a8-cd8b3799fbe2.jpeg" height=400 width=600>
+ 4
 
 ## Pughchart
 |s.no| Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
