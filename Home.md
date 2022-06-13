@@ -16,6 +16,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |9|What should be its dimension?| It should be 14* 10* 10 inches|-|-| yes|
 |10|what should be its weight?| near around 100g ball.|-|-| yes|
 |11|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
+|12|In which way it should launch the ball?| It should launch straight| -|yes|-|
 ### 1.2 Basic survey and requirements
            Table 2:obervation from a literature survey
 |S.NO|Observations from surveys|Requirements|
