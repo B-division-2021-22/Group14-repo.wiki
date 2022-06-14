@@ -64,11 +64,11 @@ Design a automatic ball launching device,which should be portable,durable and us
 |05|Indicate the process of completion|
 ## 2.2 Function tree
   
-<img src="https://user-images.githubusercontent.com/105427388/172288092-410beb40-4c36-4da9-b96e-6f73ed1815f3.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/173483129-5718e252-3176-4e9f-90a9-200af417329f.png" height=600 width=600>
 
 
 ## 2.3 Functional Clustering
-<img src="https://user-images.githubusercontent.com/105427388/172288217-5d1baf2b-ca94-46cb-a712-9291ee015674.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/173483768-f68034a8-1ac6-4d00-8f7e-6c5ec2716884.png" height=600 width=600>
 
 ## 2.4 Sub Systems Identified
 1.Handling unit
@@ -80,15 +80,15 @@ Design a automatic ball launching device,which should be portable,durable and us
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
-|01|Holding object|Cylindrical|Hemicircular|
-|02|Sensing the object|IR sensor|Weight sensor|
-|03|Indication|Light indication|Buzzer|
-|04|Launching type|Straigth|parabolic|vertical|
+|01|Storing ball |Cylindrical |semicircular|
+|02|Sensing the ball |IR sensor |Weight sensor|
+|03|Indication|Light indication |Buzzer|
+|04|Launching type |Straight |parabolic |vertical|
 |05|Mechanism|Belt|Gear|
 
 ## 2.6 Concept Generation
 #### 2.6.1 Concept 1
-<img src="https://user-images.githubusercontent.com/105427781/173403305-cb324e4d-4480-407a-baaf-2c4722a999f2.jpeg" height=400 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/173484433-6ed5aa9e-27d0-47f4-963c-038b794934bb.jpeg" height=400 width=600>
 
 
 #### 2.6.2 Concept 2
@@ -97,7 +97,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 
 #### 2.6.3 Concept 3
-<img src="https://user-images.githubusercontent.com/105427401/173398231-4fad4da8-ede6-4fef-a826-ade9d5090b97.jpeg" height=400 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/173484760-2f76ec28-4412-4cff-8b03-64ebefb4aff3.jpeg" height=400 width=600>
 
 
 
@@ -123,7 +123,7 @@ Design a automatic ball launching device,which should be portable,durable and us
 
 
 
-<img src="https://user-images.githubusercontent.com/105427781/173403332-f3bc1b66-3e2d-46b4-b1f7-7fbb3b22313e.jpeg" height=400 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/173484478-2e53e9cd-b4a2-4081-b59b-4a0fe589e469.jpeg" height=400 width=600>
 
 
  
