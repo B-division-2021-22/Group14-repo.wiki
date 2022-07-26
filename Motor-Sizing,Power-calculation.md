@@ -36,6 +36,6 @@ DC= 60rpm
 
 =1A @12V
 
-### Arduino calculaton:
+### Arduino calculation:
 
 
