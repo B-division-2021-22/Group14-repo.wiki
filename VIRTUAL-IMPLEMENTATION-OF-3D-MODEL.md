@@ -1,5 +1,10 @@
 # VIRTUAL IMPLEMENTATION OF 3D MODEL
 
-|<img src="https://user-images.githubusercontent.com/105427401/182810663-14b2a26e-bb9a-4d9e-8757-3467457078ff.png" height=600 width=600> |
-<img src="https://user-images.githubusercontent.com/105427401/182811028-1d7e6238-44c5-4b2a-bcbc-3c2bcb655e32.png" height=600 width=600>
+|<img src="https://user-images.githubusercontent.com/105427401/185399181-4ad515bc-3f82-417f-b531-edaaafbec8ce.png" height=600 width=600> |
+<img src="https://user-images.githubusercontent.com/105427401/185398860-477b1130-b236-4a7f-ab43-59c2ffd5abb6.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427401/185399508-6a76c77e-b1c0-46fc-90e4-6f63abeeac70.png" height=600 width=600>
+
+
+
+
 
