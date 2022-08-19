@@ -6,9 +6,13 @@
 
 ## Circuit arrangement for motor unit
 
-<img src="https://user-images.githubusercontent.com/105427388/181936416-7b362fce-7cd4-45bb-a5ce-f1862cdb7184.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/185644215-c18146e3-e1d7-4b69-9a8e-96d4faa17969.png" height=600 width=600>
+
+## Circuit arrangement for display unit
+
+<img src="https://user-images.githubusercontent.com/105427388/185647991-f619c88c-2bfa-44b0-be1a-dd2a1893c931.png" height=600 width=600>
 
 # Circuit arrangement for entier unit
 
-<img src="https://user-images.githubusercontent.com/105427388/181936472-bbfa8b60-f4dd-40d3-bcbd-cb5becd6046d.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427388/185646421-f3338681-e1db-41ce-9005-8b07aa0096e6.png" height=600 width=600>
 
