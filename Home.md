@@ -77,7 +77,7 @@ Design a automatic ball launching device which should be portable,durable and us
 
 2.Target unit
 
-3.Indicator unit
+3.Indicating unit
 
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
