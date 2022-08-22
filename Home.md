@@ -63,12 +63,14 @@ Design a automatic ball launching device which should be portable,durable and us
 |04|Launch the ball|
 |05|Indicate the process of completion|
 ## 2.2 Function tree
+
   
-<img src="https://user-images.githubusercontent.com/105427388/173483129-5718e252-3176-4e9f-90a9-200af417329f.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427401/185934868-f1674467-0253-4e53-aa52-18f1d1acb43d.png" height=600 width=600>
 
 
 ## 2.3 Functional Clustering
-<img src="https://user-images.githubusercontent.com/105427388/173483768-f68034a8-1ac6-4d00-8f7e-6c5ec2716884.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427401/185935367-0ba22d17-e188-4320-b015-60d96b655d4e.png" height=600 width=600>
+
 
 ## 2.4 Sub Systems Identified
 1.Handling unit
