@@ -13,7 +13,7 @@ PN toy company wants to develop new type of toys with launching and throwing mec
 |6| It should be automated or manual?| It should be automated.|yes|-|-|
 |7| What is your budget?| It should not exceed 3000.|-|-| yes|
 |8|How many such type of launcher do you want?| Nearly around 10,000.|-|-| yes|
-|9|What should be its dimension?| It should be 14* 10* 10 inches|-|-| yes|
+|9|What should be its dimension?| It should be around  14* 10* 10 inches|-|-| yes|
 |10|what should be the weight of the thing to be launched?| near around 100g ball.|-|-| yes|
 |11|What are other features should be expected?| It should attract to the children and it should be safe to use.|-| yes|-|
 |12|In which way it should launch the ball?| It should launch straight| -|yes|-|
