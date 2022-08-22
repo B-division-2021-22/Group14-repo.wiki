@@ -1,4 +1,4 @@
-# Flowchart for indivisual subunit
+# Flowchart for individual subunit
 
 ## Sensor unit
 
@@ -8,6 +8,6 @@
 
 <img src= "https://user-images.githubusercontent.com/105427388/182008369-afad7075-33aa-40e2-ad87-203594c525f7.png" height=600 width=600>
 
-# Flow chart for entier system
+# Flow chart for entire system
 
 <img src= "https://user-images.githubusercontent.com/105427388/182008441-9673fc36-5847-442f-9224-4ad52ae1d960.png" height=600 width=600>
