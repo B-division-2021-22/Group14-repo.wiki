@@ -1,4 +1,4 @@
-# Circuit arrangements for indivisual units
+# Circuit arrangements for individual units
 
 ## Circuit arrangement for sensor unit
 
@@ -12,7 +12,7 @@
 
 <img src="https://user-images.githubusercontent.com/105427388/185647991-f619c88c-2bfa-44b0-be1a-dd2a1893c931.png" height=600 width=600>
 
-# Circuit arrangement for entier unit
+# Circuit arrangement for entire unit
 
 <img src="https://user-images.githubusercontent.com/105427388/185646421-f3338681-e1db-41ce-9005-8b07aa0096e6.png" height=600 width=600>
 
