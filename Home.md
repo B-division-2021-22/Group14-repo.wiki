@@ -40,11 +40,11 @@ Design a automatic ball launching device which should be portable,durable and us
 |s.no|constraints|
 |----|-----------|
 |01|Device should be light weighted|
-|02|Dimensions should be 14* 10* 10 inches|
+|02|Dimensions should be around 14* 10* 10 inches|
 |03|It should not exceed rupees 3000 |
 |04|It should launch 100g balls|
 #### Problem definition version 1.2:-
-Design a automatic ball launching device which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch 100g balls.
+Design a automatic ball launching device which should be portable,durable and user friendly. Device cost should not exceed more than 3000 rupees and it should be light weighted, it should be around the volume of 14* 10* 10 inches and it should launch 100g balls.
 ### 1.5 Establish Functions
 |s.no|Functions|
 |----|---------|
@@ -52,7 +52,7 @@ Design a automatic ball launching device which should be portable,durable and us
 |02|Indicate the process of start and end|
 |03|Launch the ball|
 ####  Problem definition version 1.3:-
-Design a automatic ball launching device which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should not exceed the volume of 14* 10* 10 inches and it should launch 100g balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
+Design a automatic ball launching device which should be portable,durable and user friendly.Device cost should not exceed more than 3000 and it should be light weighted, device should around the volume of 14* 10* 10 inches and it should launch 100g balls.Device should hold the ball, indicate the process of start,launch the ball and indicate the process of completion.
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
 |S.No|Functions|
