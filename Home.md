@@ -83,7 +83,7 @@ Design a automatic ball launching device which should be portable,durable and us
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
 |01|Storing ball |Square|
-|02|Sensing the ball |IR sensor |Weight sensor|
+|02|sensor| IR sensor<img src="https://user-images.githubusercontent.com/105427401/186069084-c6841eaa-7fc1-4a61-9cbc-b04c95f03d62.png" height=70 width=60>| Weight sensor<img src="https://user-images.githubusercontent.com/105427401/186070076-3b8a4d09-a7a5-43bc-be5f-9aaeb630ea56.png" height=70 width=100>|
 |03|Indication|Light indication |Buzzer|
 |04|Launching type |Straight |parabolic |vertical|
 |05|Mechanism|Belt|Gear|
@@ -93,8 +93,10 @@ Design a automatic ball launching device which should be portable,durable and us
 <img src="https://user-images.githubusercontent.com/105427388/173484433-6ed5aa9e-27d0-47f4-963c-038b794934bb.jpeg" height=400 width=600>
 
 
+
 #### 2.6.2 Concept 2
 <img src="https://user-images.githubusercontent.com/105427388/173350522-f2fd7f62-a121-4a4e-9803-0bba8cf1d99e.png" height=400 width=600>
+
 
 
 
