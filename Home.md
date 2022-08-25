@@ -65,19 +65,20 @@ Design a automatic ball launching device which should be portable,durable and us
 ## 2.2 Function tree
 
   
-<img src="https://user-images.githubusercontent.com/105427401/185934868-f1674467-0253-4e53-aa52-18f1d1acb43d.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427401/186668657-c94c8cbe-b56a-4492-9902-50e935cd2759.png" height=600 width=600>
+
 
 
 ## 2.3 Functional Clustering
-<img src="https://user-images.githubusercontent.com/105427401/185935367-0ba22d17-e188-4320-b015-60d96b655d4e.png" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105427401/186669193-f5f1a361-9683-46a4-8a19-38046527aba6.png" height=600 width=600>
+
+
 
 
 ## 2.4 Sub Systems Identified
 1.Handling unit
 
-2.Target unit
-
-3.Indicating unit
+2.Indicating unit
 
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
@@ -86,8 +87,7 @@ Design a automatic ball launching device which should be portable,durable and us
 |02|sensor| <img src="https://user-images.githubusercontent.com/105427388/186073336-7dcd32c6-fac2-42c8-90a4-757e881b42c0.jpeg" height=70 width=60>IR sensor| Weight sensor<img src="https://user-images.githubusercontent.com/105427401/186070076-3b8a4d09-a7a5-43bc-be5f-9aaeb630ea56.png" height=70 width=100>|
 |03|Indication|<img src="https://user-images.githubusercontent.com/105427388/186074102-829f69d2-b691-4af3-a974-e96176eeeadf.jpg" height=70 width=60>Light indication |<img src="https://user-images.githubusercontent.com/105427388/186074830-0fc4efc3-3a29-4991-ad95-8806e61f8920.jpg" height=70 width=60>Buzzer|
 |04|Launching type |Straight |parabolic |vertical|
-|05|Mechanism|<img src="https://user-images.githubusercontent.com/105427388/186075459-bce88afe-df53-4fb7-9b79-b6ca3117797b.png" height=70 width=60>Belt|
-img src="https://user-images.githubusercontent.com/105427388/186075710-2991c3d7-8b30-46fb-a882-20ee4faf1819.jpg" height=70 width=60>Gear|
+|05|Mechanism|<img src="https://user-images.githubusercontent.com/105427388/186075459-bce88afe-df53-4fb7-9b79-b6ca3117797b.png" height=70 width=60>Belt|<img src="https://user-images.githubusercontent.com/105427388/186075710-2991c3d7-8b30-46fb-a882-20ee4faf1819.jpg" height=70 width=60>Gear|
 
 ## 2.6 Concept Generation
 #### 2.6.1 Concept 1
