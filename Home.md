@@ -83,10 +83,10 @@ Design a automatic ball launching device which should be portable,durable and us
 ## 2.5 Establishing Means-Morphological Chart
 |s.no|Functions|Means1|means2|means3|
 |----|---------|------|------|------|
-|01|Storing ball |Square|
-|02|sensor| <img src="https://user-images.githubusercontent.com/105427388/186073336-7dcd32c6-fac2-42c8-90a4-757e881b42c0.jpeg" height=70 width=60>IR sensor| Weight sensor<img src="https://user-images.githubusercontent.com/105427401/186070076-3b8a4d09-a7a5-43bc-be5f-9aaeb630ea56.png" height=70 width=100>|
+|01|Storing ball |<img src="https://user-images.githubusercontent.com/105427388/187949529-5d490d34-35ed-4009-8a32-501730f6ad62.png" height=70 width=100>Square|
+|02|sensor| <img src="https://user-images.githubusercontent.com/105427388/186073336-7dcd32c6-fac2-42c8-90a4-757e881b42c0.jpeg" height=70 width=60>IR sensor| <img src="https://user-images.githubusercontent.com/105427401/186070076-3b8a4d09-a7a5-43bc-be5f-9aaeb630ea56.png" height=70 width=100>Weight sensor|
 |03|Indication|<img src="https://user-images.githubusercontent.com/105427388/186074102-829f69d2-b691-4af3-a974-e96176eeeadf.jpg" height=70 width=60>Light indication |<img src="https://user-images.githubusercontent.com/105427388/186074830-0fc4efc3-3a29-4991-ad95-8806e61f8920.jpg" height=70 width=60>Buzzer|
-|04|Launching type |Straight |parabolic |vertical|
+|04|Launching type |<img src="https://user-images.githubusercontent.com/105427388/187951410-cc818791-347c-491e-b241-8a0209fe1657.png" height=70 width=60>Horizontal |<img src="https://user-images.githubusercontent.com/105427388/187952043-fe71910c-035e-4b22-8e6c-0af9ae8f92b6.png" height=70 width=60>parabolic |<img src="https://user-images.githubusercontent.com/105427388/187952428-43b2c198-f039-4fc4-ab0a-aa48c2c5c0ec.png" height=70 width=60>vertical|
 |05|Mechanism|<img src="https://user-images.githubusercontent.com/105427388/186075459-bce88afe-df53-4fb7-9b79-b6ca3117797b.png" height=70 width=60>Belt|<img src="https://user-images.githubusercontent.com/105427388/186075710-2991c3d7-8b30-46fb-a882-20ee4faf1819.jpg" height=70 width=60>Gear|
 
 ## 2.6 Concept Generation
