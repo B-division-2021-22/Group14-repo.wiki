@@ -17,7 +17,7 @@
 8.Radius of pinion (r)=1.5/100=0.015 m
 
 9.Torque(T)=7.89* 0.015= 0.1183 Nm
-           =0.1183* 10.197= 1.37 Nm
+           =0.1183* 10.197= 1.37 Ncm
 
 10.Motor required= 60 rpm
 
